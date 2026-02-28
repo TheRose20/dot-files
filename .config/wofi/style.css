@@ -1,0 +1,56 @@
+window {
+  font-family: "DejaVu Sans", "Font Awesome 5 Free";
+  margin: 0px;
+  border: 2px solid #f4dbd6;
+  background-color: #24273a;
+  border-radius: 10px;
+}
+
+#input {
+  margin: 5px;
+  border: none;
+  color: #cad3f5;
+  background-color: #494d64;
+}
+
+#inner-box {
+  margin: 5px;
+  border: none;
+  background-color: transparent;
+}
+
+#outer-box {
+  margin: 5px;
+  border: none;
+  background-color: transparent;
+}
+
+#scroll {
+  margin: 0px;
+  border: none;
+}
+
+#text {
+  margin: 5px;
+  border: none;
+  color: #cad3f5;
+}
+#text:selected {
+	color: #1e2030;
+}
+
+#entry {
+  border: none;
+	color: #1e2030;
+}
+
+#entry:focus {
+  border: none;
+	color: #1e2030;
+}
+
+#entry:selected {
+  background-color: #c6a0f6;
+  border-radius: 5px;
+  border: none;
+}
