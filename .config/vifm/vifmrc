@@ -65,7 +65,7 @@ set vimhelp
 " press Enter, l or Right Arrow, set this.
 set norunexec
 
-colorscheme onedark.vifm
+colorscheme catppuccin.vifm
 
 " Format for displaying time in file list. For example:
 " TIME_STAMP_FORMAT=%m/%d-%H:%M
@@ -117,7 +117,6 @@ endif
 set grepprg="grep -n -H -I -r -s %i %a %s"
 
 " List of color schemes to try (picks the first one supported by the terminal)
-colorscheme onedark
 
 " ------------------------------------------------------------------------------
 " Bookmarks
@@ -214,6 +213,10 @@ filextype {*.djvu},<image/vnd.djvu>
 filetype {*.mid,*.kar}
        \ {Play using TiMidity++}
        \ timidity %f,
+
+filetype {*.jpg,*.jpeg, *.png, *.webp}
+       \ feh %f,
+
 
 " Audio
 filetype {*.wav,*.mp3,*.flac,*.m4a,*.wma,*.ape,*.ac3,*.og[agx],*.spx,*.opus,
