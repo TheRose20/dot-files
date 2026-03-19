@@ -1,14 +1,13 @@
 {
     "layer": "bottom",
     "position": "top",
-    "height": 20,
+    "height": 15,
 
-    "modules-left": ["hyprland/workspaces", "cava", "custom/cmus"],
+    "modules-left": ["niri/workspaces", "custom/cmus"],
     "modules-center": [ "clock" ],
     "modules-right": ["tray", "bluetooth", "network", "backlight", "pulseaudio", "battery", "custom/sleep" ],
 
-
-    "hyprland/workspaces": {
+    "niri/workspaces": {
         "prsistent-workspaces": {
             "1": [],
             "2": [],
@@ -104,20 +103,10 @@
         "icon-size": 22,
 	"spacing": 10
     },
-	"custom/cmus": {
-		"format": "♪ {text}",
-        "max-lenght": 20,
-		"interval": 5,
-		"exec": "cmus-remote -C \"format_print '%a - %t'\"",
-		"exec-if": "pgrep cmus",
-		"on-click": "cmus-remote -u",
-		"on-click-right": "cmus-remote -n",
-		"on-click-middle": "cmus-remote -r",
-		"escape": true                                       
-	},
+
 	"custom/sleep": {
 		"format": "sleep",
-			"max-lenght": 20,
+		"max-lenght": 20,
 		"on-click": "systemctl suspend"
 	}
 }
