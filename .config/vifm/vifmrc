@@ -215,8 +215,8 @@ filetype {*.mid,*.kar}
        \ timidity %f,
 
 filetype {*.jpg,*.jpeg, *.png, *.webp}
+       \ swayimg %f,
        \ feh %f,
-
 
 " Audio
 filetype {*.wav,*.mp3,*.flac,*.m4a,*.wma,*.ape,*.ac3,*.og[agx],*.spx,*.opus,
@@ -297,12 +297,12 @@ filextype {*.sh3d}
 filextype {*.bmp,*.jpg,*.jpeg,*.png,*.gif,*.xpm},<image/*>
         \ {View in sxiv}
         \ sxiv %f,
+        \ {View in swayimg}
+        \ swayimg %f,
         \ {View in gpicview}
         \ gpicview %c,
         \ {View in shotwell}
         \ shotwell,
-        \ xnviewmp %f
-fileviewer {*.bmp,*.jpg,*.jpeg,*.png,*.gif,*.xpm},<image/*>
         \ xnviewmp %f
 
 " OpenRaster
