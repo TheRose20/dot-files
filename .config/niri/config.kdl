@@ -140,7 +140,7 @@ spawn-at-startup "waybar"
 
 hotkey-overlay {
     // Uncomment this line to disable the "Important Hotkeys" pop-up at startup.
-    // skip-at-startup
+    skip-at-startup
 }
 
 prefer-no-csd
@@ -201,6 +201,7 @@ window-rule {
 		// workspace "7"
 		// workspace "8"
 		// workspace "9"
+
 
 binds {
     Mod+Shift+Slash { show-hotkey-overlay; }
@@ -362,7 +363,7 @@ binds {
     Mod+Ctrl+D { reset-window-height; }
     //Mod+F { maximize-column; }
     Mod+F { fullscreen-window; }
-    Mod+Shift+F { expand-column-to-available-width; }
+    Mod+Shift+F { set-column-width "100%"; }
 
     Mod+S { center-column; }
 
